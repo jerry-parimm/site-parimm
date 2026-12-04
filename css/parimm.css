@@ -1,0 +1,181 @@
+/* Site PARIMM : styles communs à toutes les pages (polices, couleurs claires et sombres, menu du haut, pied de page). */
+
+/* Polices hébergées sur le site (aucune connexion à Google). Licence libre SIL OFL. */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/hanken-grotesk-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/hanken-grotesk-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/hanken-grotesk-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/hanken-grotesk-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/hanken-grotesk-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/hanken-grotesk-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/newsreader-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/newsreader-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/newsreader-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/newsreader-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Couleurs : mode clair par défaut, mode sombre si l'appareil est réglé en sombre. */
+:root{
+  color-scheme:light dark;
+  --fond:#ffffff;--fond2:#eef2f9;--fond3:#f6f8fc;
+  --texte:#1b2540;--texte2:#33405c;--texte3:#4a556e;
+  --bleu:#2F5496;--bleu-h:#244378;--bleu-fond:#2F5496;--bleu-fond-h:#244378;
+  --trait:#d3dbeb;--trait2:#e3e8f3;--trait3:#c3cde0;
+  --ombre:0 10px 30px rgba(27,37,64,.12);
+  --logo-filtre:none;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --fond:#0e1422;--fond2:#151d31;--fond3:#121a2b;
+    --texte:#e8edf7;--texte2:#c5cee2;--texte3:#9aa6bf;
+    --bleu:#9fbbef;--bleu-h:#c6d6f6;--bleu-fond:#3a62b3;--bleu-fond-h:#4b74c6;
+    --trait:#2a3551;--trait2:#212b43;--trait3:#33405f;
+    --ombre:0 10px 30px rgba(0,0,0,.45);
+    --logo-filtre:brightness(0) invert(.93);
+  }
+  .btn-d{background:transparent!important}
+  .btn-d:hover{background:var(--fond2)!important}
+  img.logo-clair{filter:var(--logo-filtre)}
+}
+html{background:var(--fond)}
+body{background:var(--fond)!important;color:var(--texte)}
+
+/* Boutons « téléphone » et « email » (pastilles) */
+a[href^="tel:"],a[href^="mailto:"]{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;margin:2px 0;border:1px solid var(--bleu);border-radius:999px;color:var(--bleu);text-decoration:none;font-weight:600;font-size:.95em;line-height:1.3;background:var(--fond)}
+a[href^="tel:"]:hover,a[href^="mailto:"]:hover{background:var(--bleu-fond);border-color:var(--bleu-fond);color:#fff}
+a[href^="tel:"]::before,a[href^="mailto:"]::before{content:"";width:15px;height:15px;flex:none;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+a[href^="tel:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z'/%3E%3C/svg%3E")}
+a[href^="mailto:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z'/%3E%3C/svg%3E")}
+.clinks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px}
+
+/* ------------------------------------------------------------ menu du haut */
+.hdr{position:sticky;top:0;z-index:50;font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--fond);border-bottom:1px solid var(--trait);transition:box-shadow .2s}
+.hdr.ombre{box-shadow:0 4px 18px rgba(15,25,50,.08)}
+.hdr-in{max-width:1240px;margin:0 auto;padding:10px 32px;display:flex;align-items:center;gap:24px}
+.hlogo{display:block;flex:none;text-decoration:none;line-height:0}
+.hlogo img{display:block;height:54px;width:auto;filter:var(--logo-filtre);transition:transform .2s}
+.hlogo:hover img{transform:scale(1.05)}
+.hnav{flex:1;display:flex;justify-content:center;align-items:center;gap:4px 30px;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
+.hnav a{color:var(--bleu);text-decoration:none;padding:12px 0;position:relative;white-space:nowrap}
+.hnav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:currentColor;transform:scaleX(0);transition:transform .2s}
+.hnav a:hover::after,.hnav a[aria-current="page"]::after{transform:scaleX(1)}
+.hnav a[aria-current="page"]{font-weight:600}
+.hnav .hespace-m{display:none}
+.hespace{display:inline-flex;align-items:center;gap:9px;flex:none;padding:11px 18px;border:1px solid var(--bleu);border-radius:999px;color:var(--bleu);text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.02em;white-space:nowrap;transition:background .15s,color .15s}
+.hespace:hover,.hespace[aria-current="page"]{background:var(--bleu-fond);border-color:var(--bleu-fond);color:#fff}
+.hespace svg{width:18px;height:18px;flex:none}
+.hburger{display:none;margin-left:auto;align-items:center;gap:8px;font:inherit;font-size:13px;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:var(--bleu);background:transparent;border:1px solid var(--trait3);border-radius:999px;padding:10px 16px;cursor:pointer}
+.hburger span{display:block;width:18px;height:2px;background:currentColor;position:relative;transition:background .2s}
+.hburger span::before,.hburger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;transition:transform .2s}
+.hburger span::before{top:-6px}.hburger span::after{top:6px}
+.hburger[aria-expanded="true"] span{background:transparent}
+.hburger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.hburger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:1100px){.hnav{gap:4px 22px;font-size:12px}}
+@media (max-width:980px){
+  .hdr-in{padding:8px 20px;gap:12px}
+  .hlogo img{height:46px}
+  .hburger{display:inline-flex}
+  .hdr-in>.hespace{margin-left:auto;padding:0;width:46px;height:46px;justify-content:center}
+  .hdr-in>.hespace span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .hburger{margin-left:0}
+  .hnav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--fond);border-bottom:1px solid var(--trait);box-shadow:0 18px 30px rgba(15,25,50,.12);padding:6px 20px 22px;font-size:15px;max-height:calc(100vh - 80px);overflow-y:auto}
+  .hdr.ouvert .hnav{display:flex}
+  .hnav a{padding:16px 4px;border-bottom:1px solid var(--trait2)}
+  .hnav a::after{display:none}
+  .hnav .hespace-m{display:flex;justify-content:center;margin-top:18px;border:1px solid var(--bleu);border-radius:999px;text-transform:none;letter-spacing:.02em;font-weight:600}
+}
+
+/* ------------------------------------------------------------ pied de page */
+footer{background:var(--fond)!important;color:var(--texte)!important}
+.flogo{display:block;height:112px;width:auto}
+@media (prefers-color-scheme:dark){.flogo{filter:var(--logo-filtre)}}
+.fnav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:2px 28px!important;width:100%!important;max-width:900px}
+.fnav a{width:auto!important;padding:8px 0!important}
+.mesure-choix{font:inherit;font-size:inherit;color:var(--bleu);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+
+/* ------------------------------------------------------------ pages ajoutées (estimation, espace client) */
+.intro{padding-top:56px;padding-bottom:28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.intro p{max-width:38em;color:var(--texte2)}
+.atouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:980px;margin:0 auto 36px}
+.atout{border:1px solid var(--trait);border-radius:6px;padding:20px 20px 18px;background:var(--fond3);text-align:left}
+.atout strong{display:block;font-family:Newsreader,Georgia,serif;font-weight:500;font-size:22px;color:var(--bleu);margin-bottom:4px}
+.atout p{font-size:15.5px;color:var(--texte2);line-height:1.55}
+.espaces{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1000px;margin:0 auto}
+.espace{border:1px solid var(--trait);border-radius:8px;padding:30px 28px;background:var(--fond);display:flex;flex-direction:column;gap:14px;text-align:left;box-shadow:var(--ombre)}
+.espace h2{text-align:left;font-size:30px}
+.espace ul{margin:0;padding-left:20px;color:var(--texte2);font-size:16px;line-height:1.7}
+.espace .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--fond2);color:var(--bleu)}
+.espace .ic svg{width:24px;height:24px}
+.bientot{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--bleu);background:var(--fond2);border-radius:999px;padding:6px 12px}
+.estim-cta{background:var(--fond2)}
+.hero .btn{background:#fff!important;color:#2F5496!important}.hero .btn:hover{background:#e6ecf7!important}
+.estim-cta .wrap{padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.estim-cta p{max-width:36em;color:var(--texte2)}
