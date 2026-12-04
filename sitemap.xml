@@ -17,6 +17,10 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://parimm.com/gestion-locative/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://parimm.com/agence/</loc>
     <priority>0.8</priority>
   </url>

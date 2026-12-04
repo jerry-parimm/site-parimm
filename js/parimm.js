@@ -32,16 +32,6 @@
     ombre();
   }
 
-  // Acheter / Louer : les deux mènent à « Nos biens », filtré sur la vente ou la location.
-  if (/^\/nos-biens\/?$/.test(location.pathname)) {
-    var t = /transaction=location/.test(location.search) ? 'location' : /transaction=vente/.test(location.search) ? 'vente' : '';
-    Array.prototype.forEach.call(document.querySelectorAll('.hnav a'), function (a) {
-      var h = a.getAttribute('href') || '';
-      if (h.indexOf('/nos-biens/') !== 0) return;
-      if (t && h.indexOf('transaction=' + t) > 0) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-    });
-  }
-
   // ---------------------------------------------------------------- mesure d'audience (sans cookie)
   function refus() {
     try { if (localStorage.getItem('parimm-mesure') === 'non') return true; } catch (e) { /* stockage indisponible */ }
