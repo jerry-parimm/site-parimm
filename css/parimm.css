@@ -194,13 +194,16 @@ footer{background:var(--fond)!important;color:var(--texte)!important}
 .atout strong{display:block;font-family:Newsreader,Georgia,serif;font-weight:500;font-size:22px;color:var(--bleu);margin-bottom:4px}
 .atout p{font-size:15.5px;color:var(--texte2);line-height:1.55}
 .espaces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px;max-width:1000px;margin:0 auto}
-.espace{border:1px solid var(--trait);border-radius:8px;padding:30px 28px;background:var(--fond);display:flex;flex-direction:column;gap:14px;text-align:left;box-shadow:var(--ombre)}
-.espace h2{text-align:left;font-size:30px}
-.espace ul{margin:0;padding-left:20px;color:var(--texte2);font-size:16px;line-height:1.7}
-.espace .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--fond2);color:var(--bleu)}
-.espace .ic svg{width:24px;height:24px}
-.bientot{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--bleu);background:var(--fond2);border-radius:999px;padding:6px 12px}
+.espace{border:1px solid var(--trait);border-radius:8px;padding:32px 28px;background:var(--fond);display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;box-shadow:var(--ombre)}
+.espace h2{text-align:center;font-size:30px}
+.espace ul{margin:0;padding:0;list-style:none;color:var(--texte2);font-size:16px;line-height:1.7;text-align:center}
+.espace li+li{margin-top:2px}
+.espace .ic{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--fond2);color:var(--bleu);flex:none}
+.espace .ic svg{width:26px;height:26px;display:block}
+.bientot{display:inline-flex;align-self:center;align-items:center;gap:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--bleu);background:var(--fond2);border-radius:999px;padding:6px 12px}
 .estim-cta{background:var(--fond2)}
 .hero .btn{background:#fff!important;color:#2F5496!important}.hero .btn:hover{background:#e6ecf7!important}
 .estim-cta .wrap{padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
 .estim-cta p{max-width:36em;color:var(--texte2)}
+.estim-suite .wrap{padding-top:0}
+.separe{display:block;width:72px;height:2px;border-radius:2px;background:var(--bleu);opacity:.35;margin:0 auto 22px}
