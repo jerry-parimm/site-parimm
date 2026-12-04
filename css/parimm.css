@@ -207,3 +207,7 @@ footer{background:var(--fond)!important;color:var(--texte)!important}
 .estim-cta p{max-width:36em;color:var(--texte2)}
 .estim-suite .wrap{padding-top:0}
 .separe{display:block;width:72px;height:2px;border-radius:2px;background:var(--bleu);opacity:.35;margin:0 auto 22px}
+/* Phrase « Nous avons hâte de vous remettre vos clés » (accueil, nos biens, contact, remerciements des formulaires) */
+.cles{display:block;text-align:center;margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(20px,2.4vw,24px);line-height:1.3;color:var(--bleu);text-wrap:balance}
+.cles::before{content:"";display:inline-block;width:.95em;height:.95em;margin-right:.4em;vertical-align:-.1em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='7.5' cy='15.5' r='4.5'/%3E%3Cpath d='M10.7 12.3 20 3M16.5 6.5l3 3M14 9l2 2'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='7.5' cy='15.5' r='4.5'/%3E%3Cpath d='M10.7 12.3 20 3M16.5 6.5l3 3M14 9l2 2'/%3E%3C/svg%3E") center/contain no-repeat}
+.cles-hero{text-align:left;color:#fff;font-size:clamp(20px,2.2vw,26px);margin-top:-10px;text-shadow:0 1px 12px rgba(12,24,60,.45)}
