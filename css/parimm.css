@@ -184,8 +184,6 @@ a[href^="mailto:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 footer{background:var(--fond)!important;color:var(--texte)!important}
 .flogo{display:block;height:112px;width:auto}
 @media (prefers-color-scheme:dark){.flogo{filter:var(--logo-filtre)}}
-.fnav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:2px 28px!important;width:100%!important;max-width:900px}
-.fnav a{width:auto!important;padding:8px 0!important}
 .mesure-choix{font:inherit;font-size:inherit;color:var(--bleu);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 
 /* ------------------------------------------------------------ pages ajoutées (estimation, espace client) */
