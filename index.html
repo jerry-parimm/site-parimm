@@ -87,18 +87,30 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 <header class="hdr">
 <div class="hdr-in">
 <a class="hlogo" href="/" aria-label="PARIMM, accueil"><img src="/images/logo-p-maison-200.png" alt="PARIMM Immobilier &amp; Conseils, agence immobilière à Paris 15e" width="188" height="200"></a>
-<nav class="hnav" id="menu" aria-label="Menu principal">
-<a href="/nos-biens/?transaction=vente">Acheter</a>
-<a href="/nos-biens/?transaction=location">Louer</a>
-<a href="/estimation/">Estimer mon bien</a>
-<a href="/services/">Services</a>
-<a href="/agence/">L'agence</a>
-<a href="/contact/">Contact</a>
-<a class="hespace-m" href="/espace-client/">Espace client (propriétaires, locataires)</a>
-</nav>
+<a class="hraccourci" href="/estimation/">Estimer mon bien</a>
 <a class="hespace" href="/espace-client/" title="Espace des propriétaires et des locataires"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Espace client</span></a>
-<button class="hburger" type="button" aria-expanded="false" aria-controls="menu"><span></span>Menu</button>
+<button class="hburger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="hb-traits"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></g><g class="hb-maison"><path pathLength="1" d="M3.5 11.5 12 4.5l8.5 7"/><path pathLength="1" d="M6 10v10h12V10"/><path pathLength="1" d="M10 20v-5.5h4V20"/></g></svg></button>
 </div>
+<nav class="hnav" id="menu" aria-label="Menu principal">
+<div class="hnav-in">
+<div class="hnav-liens">
+<a href="/" aria-current="page"><span class="hn-num">01</span>Accueil</a>
+<a href="/nos-biens/?transaction=vente"><span class="hn-num">02</span>Acheter</a>
+<a href="/nos-biens/?transaction=location"><span class="hn-num">03</span>Louer</a>
+<a href="/estimation/"><span class="hn-num">04</span>Estimer mon bien</a>
+<a href="/services/"><span class="hn-num">05</span>Services</a>
+<a href="/agence/"><span class="hn-num">06</span>L'agence</a>
+<a href="/nos-honoraires/"><span class="hn-num">07</span>Honoraires</a>
+<a href="/contact/"><span class="hn-num">08</span>Contact</a>
+</div>
+<div class="hnav-info">
+<p class="hnav-titre">PARIMM Immobilier &amp; Conseils</p>
+<p>39 rue du Docteur Roux, 75015 Paris<br>Du lundi au vendredi, de 10h à 18h30</p>
+<a class="hnav-tel" href="tel:+33145670519">01 45 67 05 19</a>
+<a class="hnav-espace" href="/espace-client/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Espace client <small>propriétaires, locataires</small></a>
+</div>
+</div>
+</nav>
 </header>
 <section class="rise hero" style="position: relative; overflow: hidden; background: #2b3f6b">
 <picture><source srcset="/images/couverture.webp" type="image/webp"><img class="hero-img" fetchpriority="high" decoding="async" src="/images/couverture.jpg" alt="Balcon parisien avec vue sur les toits haussmanniens et la tour Eiffel au coucher du soleil (image générée par intelligence artificielle)" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover"></picture>

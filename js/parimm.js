@@ -6,17 +6,25 @@
   var CRM = 'https://crm.parimm.com';
 
   // ---------------------------------------------------------------- menu
+  // Bouton à trois traits : ouvre le panneau du menu ; les traits deviennent une petite maison (voir parimm.css).
   var hdr = document.querySelector('.hdr');
   var bouton = document.querySelector('.hburger');
-  function fermer() { if (!hdr) return; hdr.classList.remove('ouvert'); if (bouton) bouton.setAttribute('aria-expanded', 'false'); }
+  function ouvrir(oui) {
+    if (!hdr || !bouton) return;
+    hdr.classList.toggle('ouvert', oui);
+    bouton.setAttribute('aria-expanded', String(oui));
+    bouton.setAttribute('aria-label', oui ? 'Fermer le menu' : 'Ouvrir le menu');
+  }
+  function fermer() { ouvrir(false); }
   if (hdr && bouton) {
-    bouton.addEventListener('click', function () {
-      var ouvert = !hdr.classList.contains('ouvert');
-      hdr.classList.toggle('ouvert', ouvert);
-      bouton.setAttribute('aria-expanded', String(ouvert));
+    bouton.addEventListener('click', function () { ouvrir(!hdr.classList.contains('ouvert')); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && hdr.classList.contains('ouvert')) { fermer(); bouton.focus(); }
     });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermer(); });
     document.addEventListener('click', function (e) { if (!hdr.contains(e.target)) fermer(); });
+    Array.prototype.forEach.call(hdr.querySelectorAll('.hnav a'), function (a) { a.addEventListener('click', fermer); });
+    // Retour arrière du navigateur (page gardée en mémoire) : menu fermé.
+    window.addEventListener('pageshow', fermer);
   }
   if (hdr) {
     var ombre = function () { hdr.classList.toggle('ombre', window.scrollY > 8); };
