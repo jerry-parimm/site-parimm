@@ -211,6 +211,21 @@ a[href^="mailto:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 }
 @media (max-width:360px){.hm-sous{display:none}}
 
+/* ------------------------------------------------------------ langue */
+/* Petit bouton du bandeau : drapeau de la langue actuelle, deux flèches, drapeau de l'autre langue (FR ⇄ EN). */
+.hlang{display:inline-flex;align-items:center;gap:6px;flex:none;height:44px;padding:0 12px;border:1px solid var(--trait3);border-radius:999px;color:var(--texte3);text-decoration:none;transition:border-color .2s,color .2s,background .2s}
+.hlang:hover,.hlang:focus-visible{border-color:var(--bleu);color:var(--bleu)}
+.hl-dr{display:block;width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px rgba(15,25,50,.18)}
+.hl-dr:last-child{opacity:.8}
+.hlang:hover .hl-dr:last-child{opacity:1}
+.hl-fl{display:block;width:15px;height:15px;transition:transform .3s}
+.hlang:hover .hl-fl{transform:rotate(180deg)}
+@media (max-width:980px){.hlang{height:40px;padding:0 9px;gap:4px}.hl-dr{width:19px;height:13px}.hl-fl{width:13px;height:13px}}
+@media (max-width:420px){.hlang{height:36px;padding:0 7px;gap:3px}.hl-dr{width:17px;height:12px}.hl-fl{width:11px;height:11px}.hlogo{gap:9px}.hl-m{height:38px}.hmarque{padding-left:9px}.hm-nom{font-size:17px;letter-spacing:.15em}}
+@media (max-width:360px){.hmarque{display:none}}
+@media print{.hlang{display:none}}
+/* fin langue */
+
 /* ------------------------------------------------------------ pied de page */
 footer{background:var(--fond)!important;color:var(--texte)!important}
 .flogo{display:block;height:112px;width:auto}
