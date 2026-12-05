@@ -159,12 +159,16 @@
     /* ---------- avis Google */
     'Ils nous ont fait confiance': 'They trusted us', 'Avis Google': 'Google reviews', 'Lire la suite': 'Read more',
     'Voir tous nos avis sur Google': 'See all our reviews on Google', 'Laisser un avis': 'Leave a review', 'Prénom N.': 'First name L.',
+    'Sélection de nos avis 5 étoiles, recopiés mot pour mot depuis notre fiche Google (noms réduits aux initiales). Tous nos avis, quelle que soit leur note, sont visibles sur Google.': 'A selection of our 5-star reviews, copied word for word from our Google profile (names shortened to initials, reviews in French). All our reviews, whatever their rating, can be read on Google.',
     '« Ici s\'affichera un avis de votre fiche Google. »': '“A review from your Google profile will appear here.”',
     'Aperçu : ici s\'afficheront vos vrais avis Google, une fois recopiés dans le CRM (Réglages > Avis Google). Tant qu\'aucun avis n\'est rempli, ce bloc n\'apparaît pas sur le site.': 'Preview: your real Google reviews will appear here once copied into the CRM (Settings > Google reviews). Until a review is filled in, this block does not appear on the site.'
   };
 
   // Motifs : textes qui contiennent un nombre, un prénom ou un prix.
   var R = [
+    [/^· Propriétaire bailleur$/, '· Landlord'], [/^· Propriétaire en gestion$/, '· Owner, property management client'],
+    [/^· Vendeur$/, '· Seller'], [/^· Vendeuse$/, '· Seller'], [/^· Acheteur$/, '· Buyer'], [/^· Acheteuse$/, '· Buyer'],
+    [/^· Locataire$/, '· Tenant'], [/^· Propriétaire$/, '· Owner'],
     [/^À vendre \((\d+)\)$/, 'For sale ($1)'], [/^À louer \((\d+)\)$/, 'For rent ($1)'],
     [/^1 bien$/, '1 property'], [/^(\d+) biens$/, '$1 properties'],
     [/^1 bien correspondant à vos critères$/, '1 property matching your criteria'], [/^(\d+) biens correspondants à vos critères$/, '$1 properties matching your criteria'],

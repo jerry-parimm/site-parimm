@@ -1,0 +1,1 @@
+Ne pas modifier ici : copie faite par scripts/site/outils-site.py du CRM (dépôt crm-parimm).

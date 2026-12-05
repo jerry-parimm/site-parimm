@@ -49,6 +49,42 @@
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://parimm.com/en/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/properties/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/valuation/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/property-management/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/services/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/agency/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/fees/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/contact/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://parimm.com/en/client-area/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://parimm.com/prix-immobilier/</loc>
     <priority>0.7</priority>
   </url>
@@ -178,42 +214,6 @@
   </url>
   <url>
     <loc>https://parimm.com/prix-immobilier/saint-mande/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/properties/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/valuation/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/property-management/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/services/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/agency/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/fees/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/contact/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/en/client-area/</loc>
     <priority>0.6</priority>
   </url>
 </urlset>

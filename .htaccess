@@ -11,6 +11,7 @@ ErrorDocument 404 /404.html
 # Le site est mis à jour depuis GitHub : les coulisses (dossier .git, notes) ne doivent jamais être visibles.
 RedirectMatch 404 (^|/)\.git
 RedirectMatch 404 ^/CLAUDE\.md$
+RedirectMatch 404 ^/(outils|\.github)/
 
 <IfModule mod_rewrite.c>
 RewriteEngine On

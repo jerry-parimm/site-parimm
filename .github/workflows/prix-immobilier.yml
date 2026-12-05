@@ -1,0 +1,27 @@
+# Pages « Prix de l'immobilier » recalculées chaque mois avec les dernières ventes publiques (DVF, data.gouv.fr).
+# Le générateur est une copie de celui du CRM (outils/prix-immobilier/, remise à jour par scripts/site/outils-site.py
+# du CRM). Rien n'est enregistré si un téléchargement échoue ; o2switch récupère ensuite le site comme d'habitude.
+name: Prix de l'immobilier
+on:
+  schedule:
+    - cron: '23 4 3 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  recalculer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Recalculer les pages
+        run: node outils/prix-immobilier/scripts/site/prix-immobilier.mjs . "$RUNNER_TEMP/dvf"
+      - name: Enregistrer s'il y a du nouveau
+        run: |
+          git add prix-immobilier sitemap.xml
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git -c user.name="PARIMM (mise à jour automatique)" -c user.email="noreply@parimm.com" commit -m "Prix de l'immobilier : mise à jour automatique ($(date +%m/%Y))"
+          git push
