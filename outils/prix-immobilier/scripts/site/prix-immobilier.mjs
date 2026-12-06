@@ -155,11 +155,19 @@ function suivi(l) {
 <script src="https://crm.parimm.com/api/public/site/suivi-prix.js" defer></script>`;
 }
 
+// Google coupe les descriptions au-delà d'environ 155 caractères : la fin n'est ajoutée que si elle tient.
+const DESCRIPTION_MAX = 155;
+function descriptionCourte(debut, fin = '') {
+  if ((debut + fin).length <= DESCRIPTION_MAX) return debut + fin;
+  if (debut.length <= DESCRIPTION_MAX) return debut;
+  return debut.slice(0, DESCRIPTION_MAX - 1).replace(/\s+\S*$/, '') + '…';
+}
+
 function pageLieu(l, s, tous, gab, paris) {
   const url = `https://parimm.com/prix-immobilier/${l.slug}/`;
   const periode = `de ${moisAnnee(s.debut)} à ${moisAnnee(s.fin)}`;
   const titre = `Prix de l'immobilier à ${l.nom} (${l.cp}) : prix au m² · PARIMM`;
-  const description = `Prix au m² des appartements à ${l.nom} : ${euros(s.m2, 10).replace(/&nbsp;/g, ' ')} en médiane, d'après ${s.nb} ventes réelles ${periode}. Prix par nombre de pièces, évolution et estimation gratuite.`;
+  const description = descriptionCourte(`Prix au m² à ${l.nom} : ${euros(s.m2, 10).replace(/&nbsp;/g, ' ')} en médiane, d'après ${s.nb} ventes réelles ${periode}.`, ' Prix par pièces et estimation gratuite.');
   const faq = [
     [`Quel est le prix du m² à ${l.nom} ?`, `D'après les ${s.nb} ventes d'appartements enregistrées ${periode}, le prix médian est de ${euros(s.m2, 10).replace(/&nbsp;/g, ' ')} le m². La moitié des ventes se situent entre ${euros(s.bas, 10).replace(/&nbsp;/g, ' ')} et ${euros(s.haut, 10).replace(/&nbsp;/g, ' ')} le m².`],
     [`Les prix montent-ils à ${l.nom} ?`, s.evolution == null ? 'Il n\'y a pas assez de ventes sur deux ans pour mesurer une évolution fiable.' : `Sur un an, le prix médian au m² a évolué de ${pct(s.evolution).replace(/&nbsp;/g, ' ')} par rapport aux douze mois précédents.`],
@@ -214,7 +222,7 @@ function pageAccueil(tous, gab, paris) {
   const url = 'https://parimm.com/prix-immobilier/';
   const fin_ = tous[0].s.fin;
   const titre = "Prix de l'immobilier à Paris et dans les communes voisines · PARIMM";
-  const description = `Prix au m² des appartements dans chaque arrondissement de Paris et dans les communes voisines (Boulogne, Issy, Neuilly, Vincennes…), d'après les ventes réelles jusqu'en ${moisAnnee(fin_)}.`;
+  const description = descriptionCourte(`Prix au m² des appartements dans chaque arrondissement de Paris et les communes voisines, d'après les ventes réelles jusqu'en ${moisAnnee(fin_)}.`);
   const ligne = ({ l, s }) => `<tr><td><a href="/prix-immobilier/${l.slug}/">${sup(l.nom)}</a></td><td><b>${euros(s.m2, 10)}</b></td><td>${s.evolution == null ? '—' : pct(s.evolution)}</td><td>${s.nb}</td></tr>`;
   const tableau = (liste) => `<div class="px-defile"><table class="px-t"><thead><tr><th>Lieu</th><th>Prix médian au m²</th><th>Sur un an</th><th>Ventes</th></tr></thead><tbody>\n${liste.map(ligne).join('\n')}\n</tbody></table></div>`;
   return `${tete({ titre, description, url, fil: [['Accueil', 'https://parimm.com/'], ["Prix de l'immobilier", url]] })}${gab.entete}
