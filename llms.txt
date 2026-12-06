@@ -1,0 +1,27 @@
+# PARIMM Immobilier & Conseils
+
+> Agence immobilière du 15e arrondissement de Paris, fondée en 1994 : vente, achat, location, gestion locative et estimation d'appartements à Paris et en Île-de-France.
+
+- Adresse : 39 rue du Docteur Roux, 75015 Paris (métro Pasteur, lignes 6 et 12)
+- Horaires : du lundi au vendredi, de 10 h à 18 h 30
+- Téléphone : 01 45 67 05 19 · Email : parimm@parimm.com
+- Quartiers : tout le 15e (Pasteur, Vaugirard, Convention, Commerce, Cambronne, Grenelle, Beaugrenelle, Javel, Saint-Lambert, Necker, Porte de Versailles), tout Paris et l'Île-de-France
+- Langues : français, anglais
+
+## Pages principales
+
+- [Accueil](https://parimm.com/) : présentation de l'agence et questions fréquentes
+- [Nos biens](https://parimm.com/nos-biens/) : appartements à vendre et à louer
+- [Estimation gratuite en ligne](https://parimm.com/estimation/) : prix d'après les ventes réelles du quartier, rappel sous 48 heures
+- [Estimation de loyer](https://parimm.com/estimation-loyer/) : loyer conseillé et plafond de l'encadrement des loyers à Paris
+- [Gestion locative](https://parimm.com/gestion-locative/) : mise en location, bail, loyers, quittances, suivi du locataire
+- [Nos services](https://parimm.com/services/)
+- [Nos honoraires](https://parimm.com/nos-honoraires/) : barème complet publié
+- [L'agence et l'équipe](https://parimm.com/agence/)
+- [Contact](https://parimm.com/contact/)
+- [Prix de l'immobilier à Paris](https://parimm.com/prix-immobilier/) : prix au m² par arrondissement et commune voisine, d'après les ventes réelles (DVF), mis à jour chaque mois
+- [Prix au m² dans le 15e](https://parimm.com/prix-immobilier/paris-15e/)
+
+## English
+
+- [English version of the website](https://parimm.com/en/)
