@@ -56,6 +56,7 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .px-barre i{display:block;height:12px;border-radius:6px;background:var(--bleu-fond)}
 .px-barre b{text-align:right;color:var(--bleu)}
 .px-cta{margin-top:56px;padding:36px 32px;border-radius:16px;background:var(--fond2);display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.px-boutons{display:flex;flex-wrap:wrap;gap:12px}
 .px-cta h3{font-size:26px;margin-bottom:8px}.px-cta p{color:var(--texte2);margin-bottom:16px}
 .px-source{margin:40px 0 64px;font-size:14px;color:var(--texte3);line-height:1.6}
 .px-voisins{display:flex;flex-wrap:wrap;gap:8px 10px}.px-voisins a{padding:7px 14px;border:1px solid var(--trait3);border-radius:999px;text-decoration:none;font-size:15px}
@@ -125,7 +126,7 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 <section class="wrap">
 <div class="px-cta">
 <div><h3>Combien vaut votre bien ?</h3><p>Ces prix sont des moyennes. Pour votre appartement, l'étage, l'état, la vue ou l'extérieur changent tout : faites une estimation gratuite, puis un conseiller PARIMM l'affine avec vous sous 48&nbsp;heures.</p><a class="btn" href="/estimation/">Estimer mon bien</a></div>
-<div><h3>Vous louez votre bien à Paris ?</h3><p>À Paris, les loyers sont encadrés : calculez le loyer conseillé et le plafond légal de votre quartier. Puis confiez-nous la gestion : locataire, bail, loyers, quittances, avec une seule interlocutrice.</p><a class="btn-l" href="/estimation-loyer/">Estimer mon loyer</a> <a class="btn-l" href="/gestion-locative/">Gestion locative</a></div>
+<div><h3>Vous louez votre bien à Paris ?</h3><p>À Paris, les loyers sont encadrés : calculez le loyer conseillé et le plafond légal de votre quartier. Puis confiez-nous la gestion : locataire, bail, loyers, quittances, avec une seule interlocutrice.</p><div class="px-boutons"><a class="btn-l" href="/estimation-loyer/">Estimer mon loyer</a><a class="btn-l" href="/gestion-locative/">Gestion locative</a></div></div>
 </div>
 <div id="parimm-suivi-prix" data-lieu="" data-nom="" data-lieux="paris-1er:Paris 1er|paris-2e:Paris 2e|paris-3e:Paris 3e|paris-4e:Paris 4e|paris-5e:Paris 5e|paris-6e:Paris 6e|paris-7e:Paris 7e|paris-8e:Paris 8e|paris-9e:Paris 9e|paris-10e:Paris 10e|paris-11e:Paris 11e|paris-12e:Paris 12e|paris-13e:Paris 13e|paris-14e:Paris 14e|paris-15e:Paris 15e|paris-16e:Paris 16e|paris-17e:Paris 17e|paris-18e:Paris 18e|paris-19e:Paris 19e|paris-20e:Paris 20e|boulogne-billancourt:Boulogne-Billancourt|issy-les-moulineaux:Issy-les-Moulineaux|vanves:Vanves|malakoff:Malakoff|montrouge:Montrouge|neuilly-sur-seine:Neuilly-sur-Seine|levallois-perret:Levallois-Perret|clichy:Clichy|courbevoie:Courbevoie|puteaux:Puteaux|vincennes:Vincennes|saint-mande:Saint-Mandé"></div>
 <script src="https://crm.parimm.com/api/public/site/suivi-prix.js" defer></script>
