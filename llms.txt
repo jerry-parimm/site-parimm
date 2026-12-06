@@ -1,11 +1,12 @@
 # PARIMM Immobilier & Conseils
 
-> Agence immobilière du 15e arrondissement de Paris, fondée en 1994 : vente, achat, location, gestion locative et estimation d'appartements à Paris et en Île-de-France.
+> Agence immobilière du 15e arrondissement de Paris, fondée en 1994 : vente, achat, location, gestion locative et estimation d'appartements à Paris, en Île-de-France et partout en France.
 
 - Adresse : 39 rue du Docteur Roux, 75015 Paris (métro Pasteur, lignes 6 et 12)
 - Horaires : du lundi au vendredi, de 10 h à 18 h 30
 - Téléphone : 01 45 67 05 19 · Email : parimm@parimm.com
-- Quartiers : tout le 15e (Pasteur, Vaugirard, Convention, Commerce, Cambronne, Grenelle, Beaugrenelle, Javel, Saint-Lambert, Necker, Porte de Versailles), tout Paris et l'Île-de-France
+- Quartiers : tout le 15e (Pasteur, Vaugirard, Convention, Commerce, Cambronne, Grenelle, Beaugrenelle, Javel, Saint-Lambert, Necker, Porte de Versailles) et tout Paris
+- Zone : location dans tout Paris et toute l'Île-de-France ; vente et gestion locative partout en France
 - Langues : français, anglais
 
 ## Pages principales
