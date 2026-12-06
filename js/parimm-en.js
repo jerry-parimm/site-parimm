@@ -158,7 +158,7 @@
     'Plus non cumulables entièrement (prudence)': 'Strong points not fully added up (caution)', 'Moins plafonnés (prudence)': 'Weak points capped (caution)',
     /* ---------- avis Google */
     'Ils nous ont fait confiance': 'They trusted us', 'Avis Google': 'Google reviews', 'Lire la suite': 'Read more',
-    'Laisser un avis': 'Leave a review', 'Sélection d’avis 5 étoiles de notre fiche Google.': 'A selection of 5-star reviews from our Google profile.', 'Prénom N.': 'First name L.',
+    'Laisser un avis': 'Leave a review', 'Sélection d’avis de notre fiche Google.': 'A selection of reviews from our Google profile.', 'Prénom N.': 'First name L.',
     '« Ici s\'affichera un avis de votre fiche Google. »': '“A review from your Google profile will appear here.”',
     'Aperçu : ici s\'afficheront vos vrais avis Google, une fois recopiés dans le CRM (Réglages > Avis Google). Tant qu\'aucun avis n\'est rempli, ce bloc n\'apparaît pas sur le site.': 'Preview: your real Google reviews will appear here once copied into the CRM (Settings > Google reviews). Until a review is filled in, this block does not appear on the site.'
   };
