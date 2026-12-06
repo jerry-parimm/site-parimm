@@ -57,6 +57,15 @@
     document.body.appendChild(wa);
   })();
 
+  // ---------------------------------------------------------------- Aura : bulle « Une question ? » (assistante du CRM)
+  // Le script vient du CRM de l'agence ; s'il ne répond pas, la page fonctionne normalement, sans la bulle.
+  (function () {
+    var s = document.createElement('script');
+    s.src = 'https://crm.parimm.com/api/public/site/aura.js';
+    s.defer = true;
+    document.body.appendChild(s);
+  })();
+
   // ---------------------------------------------------------------- mesure d'audience (sans cookie)
   function refus() {
     try { if (localStorage.getItem('parimm-mesure') === 'non') return true; } catch (e) { /* stockage indisponible */ }

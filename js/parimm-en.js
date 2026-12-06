@@ -15,7 +15,7 @@
     'Les plus grands': 'Largest first', 'Filtres': 'Filters', 'Type de bien': 'Property type', 'Tous': 'All',
     'Appartement': 'Apartment', 'Maison': 'House', 'Pièces': 'Rooms', 'Toutes': 'Any', 'Budget maximum (€)': 'Maximum budget (€)',
     'Sans limite': 'No limit', 'Surface minimum (m²)': 'Minimum floor area (m²)', 'Localisation': 'Location', 'Partout': 'Anywhere',
-    'À vendre': 'For sale', 'À louer': 'For rent', 'Sous offre': 'Under offer', 'Photos sur demande': 'Photos on request',
+    'À vendre': 'For sale', 'À louer': 'For rent', 'Sous offre': 'Under offer', 'Nouveau': 'New', 'Baisse de prix': 'Price reduced', 'Photos sur demande': 'Photos on request',
     'charges comprises': 'service charges included', 'Prix sur demande': 'Price on request', 'Local professionnel': 'Commercial premises',
     'Effacer les filtres': 'Clear filters', 'Voir tous les biens': 'See all properties',
     'Aucun bien ne correspond à ces critères pour le moment.': 'No property matches these criteria at the moment.',

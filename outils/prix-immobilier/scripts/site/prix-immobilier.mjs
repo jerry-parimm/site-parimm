@@ -10,26 +10,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ventesDuCSV } from '../../server/services/estimation.js';
 import { telecharger } from '../apercu-site/dvf.mjs';
+import { LIEUX } from '../../server/services/lieux-prix.js';
 
-const LIEUX = [
-  ...Array.from({ length: 20 }, (_, i) => {
-    const n = i + 1;
-    const rang = n === 1 ? '1er' : `${n}e`;
-    return { code: `751${String(n).padStart(2, '0')}`, cp: `750${String(n).padStart(2, '0')}`, nom: `Paris ${rang}`, long: `Paris ${rang} arrondissement`, slug: `paris-${n === 1 ? '1er' : `${n}e`}`, paris: true, n };
-  }),
-  { code: '92012', cp: '92100', nom: 'Boulogne-Billancourt', slug: 'boulogne-billancourt' },
-  { code: '92040', cp: '92130', nom: 'Issy-les-Moulineaux', slug: 'issy-les-moulineaux' },
-  { code: '92075', cp: '92170', nom: 'Vanves', slug: 'vanves' },
-  { code: '92046', cp: '92240', nom: 'Malakoff', slug: 'malakoff' },
-  { code: '92049', cp: '92120', nom: 'Montrouge', slug: 'montrouge' },
-  { code: '92051', cp: '92200', nom: 'Neuilly-sur-Seine', slug: 'neuilly-sur-seine' },
-  { code: '92044', cp: '92300', nom: 'Levallois-Perret', slug: 'levallois-perret' },
-  { code: '92024', cp: '92110', nom: 'Clichy', slug: 'clichy' },
-  { code: '92026', cp: '92400', nom: 'Courbevoie', slug: 'courbevoie' },
-  { code: '92062', cp: '92800', nom: 'Puteaux', slug: 'puteaux' },
-  { code: '94080', cp: '94300', nom: 'Vincennes', slug: 'vincennes' },
-  { code: '94067', cp: '94160', nom: 'Saint-Mandé', slug: 'saint-mande' },
-];
+
 
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const mediane = (t) => { if (!t.length) return 0; const s = [...t].sort((a, b) => a - b); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
@@ -159,8 +142,16 @@ const fin = (pied) => `${pied}\n</div>\n\n<script src="/js/parimm.js" defer></sc
 function cta(l) {
   return `<div class="px-cta">
 <div><h3>Combien vaut votre bien ?</h3><p>Ces prix sont des moyennes. Pour votre appartement, l'étage, l'état, la vue ou l'extérieur changent tout : faites une estimation gratuite, puis un conseiller PARIMM l'affine avec vous sous 48&nbsp;heures.</p><a class="btn" href="/estimation/">Estimer mon bien</a></div>
-<div><h3>Vous louez votre bien${l.paris ? ' à Paris' : ''} ?</h3><p>Loyers, locataire, quittances, entretien : nous gérons votre bien de A à Z, avec une seule interlocutrice. Ou soyez prévenu en premier de nos nouveaux biens à vendre.</p><a class="btn-l" href="/gestion-locative/">Gestion locative</a> <a class="btn-l" href="/nos-biens/">Nos annonces</a></div>
-</div>`;
+<div><h3>Vous louez votre bien${l.paris ? ' à Paris' : ''} ?</h3><p>${l.paris ? 'À Paris, les loyers sont encadrés : calculez le loyer conseillé et le plafond légal de votre quartier. ' : 'Calculez le loyer de votre appartement d\'après les loyers du marché. '}Puis confiez-nous la gestion : locataire, bail, loyers, quittances, avec une seule interlocutrice.</p><a class="btn-l" href="/estimation-loyer/">Estimer mon loyer</a> <a class="btn-l" href="/gestion-locative/">Gestion locative</a></div>
+</div>
+${suivi(l)}`;
+}
+
+// « Recevez les prix chaque mois » : formulaire servi par le CRM (inscription, puis un email par mois avec ces chiffres).
+function suivi(l) {
+  const liste = l.slug ? '' : ` data-lieux="${LIEUX.map((x) => `${x.slug}:${x.nom}`).join('|')}"`;
+  return `<div id="parimm-suivi-prix" data-lieu="${l.slug || ''}" data-nom="${l.nom || ''}"${liste}></div>
+<script src="https://crm.parimm.com/api/public/site/suivi-prix.js" defer></script>`;
 }
 
 function pageLieu(l, s, tous, gab, paris) {
@@ -266,6 +257,9 @@ async function main(site, cache) {
     fs.writeFileSync(path.join(dossier, x.l.slug, 'index.html'), pageLieu(x.l, x.s, tous, gab, paris));
   }
   fs.writeFileSync(path.join(dossier, 'index.html'), pageAccueil(tous, gab, paris));
+  // Chiffres clés lus par le CRM pour les emails « Suivre les prix » (prix au m², évolution sur un an).
+  const donnees = { fin: tous[0].s.fin.toISOString().slice(0, 10), lieux: Object.fromEntries(tous.map((x) => [x.l.slug, { nom: x.l.nom, m2: Math.round(x.s.m2), evolution: x.s.evolution == null ? null : Math.round(x.s.evolution * 10) / 10, ventes: x.s.nb }])) };
+  fs.writeFileSync(path.join(dossier, 'donnees.json'), `${JSON.stringify(donnees)}\n`);
   // Plan du site pour Google : les pages de prix y sont ajoutées (ou remplacées).
   const plan = path.join(site, 'sitemap.xml');
   let xml = fs.readFileSync(plan, 'utf8').replace(/\s*<url>\s*<loc>https:\/\/parimm\.com\/prix-immobilier\/[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
