@@ -87,7 +87,7 @@
     'Quel est votre projet ?': 'What is your project?', 'Je souhaite vendre un bien': 'I would like to sell a property',
     'Je souhaite acheter un bien': 'I would like to buy a property', 'Je souhaite faire une estimation de mon bien': 'I would like a valuation of my property',
     'Je souhaite mettre un bien en gestion locative': 'I would like you to manage my rental property', 'Je souhaite mettre un bien en location': 'I would like to let a property',
-    'Je souhaite trouver un bien en location': 'I am looking for a property to rent', 'Autre :': 'Other:', 'Précisez votre projet': 'Tell us more about your project',
+    'Je souhaite trouver un bien en location': 'I am looking for a property to rent', 'Autre :': 'Other:', 'Autre projet': 'Other project', 'Votre projet': 'Your project', 'Un dernier mot': 'Anything else', 'Précisez votre projet': 'Tell us more about your project',
     'Votre recherche': 'Your search', 'Facultatif, mais cela nous permet de vous proposer tout de suite les bons biens.': 'Optional, but it helps us suggest the right properties straight away.',
     'Choisir': 'Choose', 'Local / commerce': 'Commercial premises / shop', 'Parking / box': 'Parking / garage', 'Autre': 'Other',
     '1 pièce (studio)': '1 room (studio)', '5 pièces et plus': '5 rooms or more', 'Secteurs souhaités': 'Preferred areas',
@@ -158,7 +158,7 @@
     'Plus non cumulables entièrement (prudence)': 'Strong points not fully added up (caution)', 'Moins plafonnés (prudence)': 'Weak points capped (caution)',
     /* ---------- avis Google */
     'Ils nous ont fait confiance': 'They trusted us', 'Avis Google': 'Google reviews', 'Lire la suite': 'Read more',
-    'Laisser un avis': 'Leave a review', 'Sélection d’avis de notre fiche Google.': 'A selection of reviews from our Google profile.', 'Prénom N.': 'First name L.',
+    'Laisser un avis': 'Leave a review', 'Avis précédent': 'Previous review', 'Avis suivant': 'Next review', 'Avis de nos clients': 'Reviews from our clients', 'carrousel': 'carousel', 'Sélection d’avis de notre fiche Google.': 'A selection of reviews from our Google profile.', 'Prénom N.': 'First name L.',
     '« Ici s\'affichera un avis de votre fiche Google. »': '“A review from your Google profile will appear here.”',
     'Aperçu : ici s\'afficheront vos vrais avis Google, une fois recopiés dans le CRM (Réglages > Avis Google). Tant qu\'aucun avis n\'est rempli, ce bloc n\'apparaît pas sur le site.': 'Preview: your real Google reviews will appear here once copied into the CRM (Settings > Google reviews). Until a review is filled in, this block does not appear on the site.'
   };
