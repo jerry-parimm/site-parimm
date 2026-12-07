@@ -143,7 +143,7 @@ const fin = (pied) => `${pied}\n</div>\n\n<script src="/js/parimm.js" defer></sc
 function cta(l) {
   return `<div class="px-cta">
 <div><h3>Combien vaut votre bien ?</h3><p>Ces prix sont des moyennes. Pour votre appartement, l'étage, l'état, la vue ou l'extérieur changent tout : faites une estimation gratuite, puis un conseiller PARIMM l'affine avec vous sous 48&nbsp;heures.</p><a class="btn" href="/estimation/">Estimer mon bien</a></div>
-<div><h3>Vous louez votre bien${l.paris ? ' à Paris' : ''} ?</h3><p>${l.paris ? 'À Paris, les loyers sont encadrés : calculez le loyer conseillé et le plafond légal de votre quartier. ' : 'Calculez le loyer de votre appartement d\'après les loyers du marché. '}Puis confiez-nous la gestion : locataire, bail, loyers, quittances, avec une seule interlocutrice.</p><div class="px-boutons"><a class="btn-l" href="/estimation-loyer/">Estimer mon loyer</a><a class="btn-l" href="/gestion-locative/">Gestion locative</a></div></div>
+<div><h3>Vous louez votre bien${l.paris ? ' à Paris' : ''} ?</h3><p>Confiez-nous la gestion : recherche du locataire, bail, loyers, quittances, avec une seule interlocutrice.</p><div class="px-boutons"><a class="btn-l" href="/gestion-locative/">Mettre mon bien en gestion</a></div></div>
 </div>
 ${suivi(l)}`;
 }

@@ -116,7 +116,7 @@ a[href^="mailto:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .clinks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px}
 
 /* ------------------------------------------------------------ menu du haut */
-/* Barre : logo et nom de l'agence à gauche, accès rapides au centre (ordinateur), espace client et bouton menu à droite
+/* Barre : logo et nom de l'agence à gauche, accès rapides au centre (ordinateur), langue et bouton menu à droite
    (trois traits qui deviennent une petite maison). Le menu s'ouvre en panneau sous la barre : trois colonnes de liens,
    juste les noms des pages, sans texte en plus. */
 .hdr{position:sticky;top:0;z-index:50;font-family:'Hanken Grotesk',system-ui,sans-serif;background:color-mix(in srgb,var(--fond) 94%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--trait);transition:box-shadow .2s}
@@ -144,9 +144,6 @@ a[href^="mailto:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .hbarre a::after{content:"";position:absolute;left:13px;right:13px;bottom:6px;height:1.5px;background:var(--bleu);transform:scaleX(0);transform-origin:left;transition:transform .25s}
 .hbarre a:hover,.hbarre a[aria-current="page"]{color:var(--bleu)}
 .hbarre a:hover::after,.hbarre a[aria-current="page"]::after{transform:scaleX(1)}
-.hespace{display:inline-flex;align-items:center;gap:9px;flex:none;padding:11px 18px;border:1px solid var(--bleu);border-radius:999px;color:var(--bleu);text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.02em;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
-.hespace:hover,.hespace[aria-current="page"]{background:var(--bleu-fond);border-color:var(--bleu-fond);color:#fff}
-.hespace svg{width:18px;height:18px;flex:none}
 
 /* Bouton menu : il passe sans arrêt des trois traits à la petite maison, puis au logo PARIMM (cycle de 6 s), pour
    attirer l'œil. Menu ouvert : l'animation s'arrête sur la maison. */
@@ -189,7 +186,6 @@ a[href^="mailto:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .hn-t{font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:1.2;color:var(--bleu)}
 .hn-groupe a[aria-current="page"] .hn-t{font-style:italic}
 .hn-groupe a[aria-current="page"] .hn-t::before{content:"";display:inline-block;width:6px;height:6px;margin:0 9px 3px 0;border-radius:50%;background:var(--bleu);vertical-align:middle}
-.hn-espace svg{flex:none;width:30px;height:30px;padding:6px;border-radius:50%;background:var(--bleu-fond);color:#fff;box-sizing:border-box}
 @media (prefers-reduced-motion:reduce){.hnav,.hn-groupe,.hb-traits path,.hb-maison path{transition:none!important}}
 @media (max-width:1180px){.hbarre{display:none}}
 @media (max-width:860px){
@@ -202,8 +198,6 @@ a[href^="mailto:"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
   .hmarque{padding-left:11px;gap:4px}
   .hm-nom{font-size:19px;letter-spacing:.18em}
   .hm-sous{font-size:8.5px;letter-spacing:.18em}
-  .hdr-in>.hespace{padding:0;width:44px;height:44px;justify-content:center}
-  .hdr-in>.hespace span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   .hburger{width:44px;height:44px}
   .hnav{max-height:calc(100vh - 61px);max-height:calc(100dvh - 61px)}
   .hnav-in{padding:14px 20px 28px}
@@ -234,7 +228,7 @@ footer{background:var(--fond)!important;color:var(--texte)!important}
 @media (prefers-color-scheme:dark){.flogo{filter:var(--logo-filtre)}}
 .mesure-choix{font:inherit;font-size:inherit;color:var(--bleu);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 
-/* ------------------------------------------------------------ pages ajoutées (estimation, espace client) */
+/* ------------------------------------------------------------ pages ajoutées (estimation) */
 .intro{padding-top:56px;padding-bottom:28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
 .intro p{max-width:38em;color:var(--texte2)}
 .atouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:18px;max-width:980px;margin:0 auto 36px}

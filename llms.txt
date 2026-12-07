@@ -14,7 +14,6 @@
 - [Accueil](https://parimm.com/) : présentation de l'agence et questions fréquentes
 - [Nos biens](https://parimm.com/nos-biens/) : appartements à vendre et à louer
 - [Estimation gratuite en ligne](https://parimm.com/estimation/) : prix d'après les ventes réelles du quartier, rappel sous 48 heures
-- [Estimation de loyer](https://parimm.com/estimation-loyer/) : loyer conseillé et plafond de l'encadrement des loyers à Paris
 - [Gestion locative](https://parimm.com/gestion-locative/) : mise en location, bail, loyers, quittances, suivi du locataire
 - [Nos services](https://parimm.com/services/)
 - [Nos honoraires](https://parimm.com/nos-honoraires/) : barème complet publié
