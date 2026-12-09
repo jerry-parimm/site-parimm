@@ -64,7 +64,7 @@ function gabarit(site) {
 
 const STYLE = `<style>
 body{margin:0;background:var(--fond);color:var(--texte);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:18px;line-height:1.6}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;margin:0;color:var(--bleu);line-height:1.12}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;margin:0;color:var(--bleu);line-height:1.12;text-align:center}
 h1{font-size:clamp(34px,5vw,56px);text-align:center}h2{font-size:clamp(26px,3.2vw,34px)}
 p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .wrap{max-width:1080px;margin:0 auto;padding-left:32px;padding-right:32px}
@@ -75,14 +75,13 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .px-fil{font-size:14px;color:var(--texte3);text-align:center;margin-bottom:14px}.px-fil a{color:var(--texte3)}
 .px-intro{max-width:44em;margin:18px auto 0;text-align:center;color:var(--texte2)}
 .px-chiffre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:36px 0 0}
-.px-chiffre div{border:1px solid var(--trait);border-radius:14px;padding:20px 22px;background:var(--fond3)}
+.px-chiffre div{border:1px solid var(--trait);border-radius:14px;padding:20px 22px;background:var(--fond3);text-align:center}
 .px-chiffre span{display:block;font-size:14px;color:var(--texte3)}
 .px-chiffre b{display:block;margin-top:6px;font-family:Newsreader,Georgia,serif;font-weight:500;font-size:34px;line-height:1.1;color:var(--bleu)}
 .px-chiffre small{display:block;margin-top:6px;font-size:14px;color:var(--texte3)}
 .px-sec{padding-top:52px}.px-sec h2{margin-bottom:16px}
 .px-t{width:100%;border-collapse:collapse;font-size:16px}
-.px-t th,.px-t td{padding:12px 10px;border-bottom:1px solid var(--trait);text-align:right;white-space:nowrap}
-.px-t th:first-child,.px-t td:first-child{text-align:left}
+.px-t th,.px-t td{padding:12px 10px;border-bottom:1px solid var(--trait);text-align:center;white-space:nowrap}
 .px-t th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--texte3);font-weight:600}
 .px-t td b{color:var(--bleu)}
 .px-t a{text-decoration:none;font-weight:600}.px-t a:hover{text-decoration:underline}
@@ -91,10 +90,10 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .px-barre{display:grid;grid-template-columns:60px 1fr 120px;align-items:center;gap:12px;font-size:16px}
 .px-barre i{display:block;height:12px;border-radius:6px;background:var(--bleu-fond)}
 .px-barre b{text-align:right;color:var(--bleu)}
-.px-cta{margin-top:56px;padding:36px 32px;border-radius:16px;background:var(--fond2);display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.px-boutons{display:flex;flex-wrap:wrap;gap:12px}
+.px-cta{margin-top:56px;padding:36px 32px;border-radius:16px;background:var(--fond2);display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:center}
+.px-boutons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 .px-cta h3{font-size:26px;margin-bottom:8px}.px-cta p{color:var(--texte2);margin-bottom:16px}
-.px-source{margin:40px 0 64px;font-size:14px;color:var(--texte3);line-height:1.6}
+.px-source{margin:40px 0 64px;font-size:14px;color:var(--texte3);line-height:1.6;text-align:center}
 .px-voisins{display:flex;flex-wrap:wrap;gap:8px 10px}.px-voisins a{padding:7px 14px;border:1px solid var(--trait3);border-radius:999px;text-decoration:none;font-size:15px}
 .px-voisins a:hover{border-color:var(--bleu)}
 @media (max-width:760px){.wrap{padding-left:18px;padding-right:18px}.px-chiffre{grid-template-columns:1fr}.px-cta{grid-template-columns:1fr;padding:26px 20px}.px-t{font-size:14px}.px-t th,.px-t td{padding:10px 5px}.px-t th{font-size:11px;letter-spacing:.03em}.px-t.p5 th:nth-child(5),.px-t.p5 td:nth-child(5){display:none}.px-barre{grid-template-columns:48px 1fr 100px}}
@@ -142,8 +141,8 @@ const fin = (pied) => `${pied}\n</div>\n\n<script src="/js/parimm.js" defer></sc
 
 function cta(l) {
   return `<div class="px-cta">
-<div><h3>Combien vaut votre bien ?</h3><p>Ces prix sont des moyennes. Pour votre appartement, l'étage, l'état, la vue ou l'extérieur changent tout : faites une estimation gratuite, puis un conseiller PARIMM l'affine avec vous sous 48&nbsp;heures.</p><a class="btn" href="/estimation/">Estimer mon bien</a></div>
-<div><h3>Vous louez votre bien${l.paris ? ' à Paris' : ''} ?</h3><p>Confiez-nous la gestion : recherche du locataire, bail, loyers, quittances, avec une seule interlocutrice.</p><div class="px-boutons"><a class="btn-l" href="/gestion-locative/">Mettre mon bien en gestion</a></div></div>
+<div><h3>Combien vaut votre bien ?</h3><p>Ces prix sont des moyennes. Pour votre appartement, l'étage, l'état, la vue ou l'extérieur changent tout : faites une estimation gratuite, puis un conseiller PARIMM l'affine avec vous sous 48&nbsp;heures.</p><a class="btn" href="/estimation/">Estimer mon bien</a></div>
+<div><h3>Vous louez votre bien${l.paris ? ' à Paris' : ''} ?</h3><p>Confiez-nous la gestion : recherche du locataire, bail, loyers, quittances, avec une seule interlocutrice.</p><div class="px-boutons"><a class="btn-l" href="/gestion-locative/">Mettre mon bien en gestion</a></div></div>
 </div>
 ${suivi(l)}`;
 }
@@ -169,9 +168,9 @@ function pageLieu(l, s, tous, gab, paris) {
   const titre = `Prix de l'immobilier à ${l.nom} (${l.cp}) : prix au m² · PARIMM`;
   const description = descriptionCourte(`Prix au m² à ${l.nom} : ${euros(s.m2, 10).replace(/&nbsp;/g, ' ')} en médiane, d'après ${s.nb} ventes réelles ${periode}.`, ' Prix par pièces et estimation gratuite.');
   const faq = [
-    [`Quel est le prix du m² à ${l.nom} ?`, `D'après les ${s.nb} ventes d'appartements enregistrées ${periode}, le prix médian est de ${euros(s.m2, 10).replace(/&nbsp;/g, ' ')} le m². La moitié des ventes se situent entre ${euros(s.bas, 10).replace(/&nbsp;/g, ' ')} et ${euros(s.haut, 10).replace(/&nbsp;/g, ' ')} le m².`],
-    [`Les prix montent-ils à ${l.nom} ?`, s.evolution == null ? 'Il n\'y a pas assez de ventes sur deux ans pour mesurer une évolution fiable.' : `Sur un an, le prix médian au m² a évolué de ${pct(s.evolution).replace(/&nbsp;/g, ' ')} par rapport aux douze mois précédents.`],
-    ['Comment connaître le prix de mon appartement ?', 'Faites l\'estimation gratuite en ligne de PARIMM : elle utilise les ventes réelles de votre quartier, puis un conseiller vous rappelle sous 48 heures pour l\'affiner.'],
+    [`Quel est le prix du m² à ${l.nom} ?`, `D'après les ${s.nb} ventes d'appartements enregistrées ${periode}, le prix médian est de ${euros(s.m2, 10).replace(/&nbsp;/g, ' ')} le m². La moitié des ventes se situent entre ${euros(s.bas, 10).replace(/&nbsp;/g, ' ')} et ${euros(s.haut, 10).replace(/&nbsp;/g, ' ')} le m².`],
+    [`Les prix montent-ils à ${l.nom} ?`, s.evolution == null ? 'Il n\'y a pas assez de ventes sur deux ans pour mesurer une évolution fiable.' : `Sur un an, le prix médian au m² a évolué de ${pct(s.evolution).replace(/&nbsp;/g, ' ')} par rapport aux douze mois précédents.`],
+    ['Comment connaître le prix de mon appartement ?', 'Faites l\'estimation gratuite en ligne de PARIMM : elle utilise les ventes réelles de votre quartier, puis un conseiller vous rappelle sous 48 heures pour l\'affiner.'],
   ];
   const maxBarre = Math.max(...s.annees.map((a) => a.m2), 1);
   const voisins = tous.filter((x) => x.l.slug !== l.slug && x.l.paris === l.paris).slice(0, 40);
@@ -205,7 +204,7 @@ ${s.annees.map((a) => `<div class="px-barre"><span>${a.annee}</span><i style="wi
 </section>` : ''}
 
 ${s.maisons ? `<section class="wrap px-sec">
-<h2>Et les maisons ?</h2>
+<h2>Et les maisons ?</h2>
 <p style="color: var(--texte2)">${s.maisons.nb} maisons vendues sur la même période, à ${euros(s.maisons.m2, 10)} le m² en médiane (prix type : ${euros(s.maisons.prix, 1000)}).</p>
 </section>` : ''}
 

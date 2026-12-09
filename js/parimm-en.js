@@ -144,6 +144,7 @@
     'un conseiller PARIMM vous rappelle sous 48 heures': 'a PARIMM adviser will call you back within 48 hours',
     ', et peut venir voir le bien si vous le souhaitez. Pressé ? Appelez-nous :': ', and can come and see the property if you wish. In a hurry? Call us:',
     'Modifier mes réponses': 'Change my answers',
+    'Télécharger en PDF': 'Download as PDF (in French)',
     'Nous avons hâte de remettre les clés de votre bien à ses futurs propriétaires.': 'We look forward to handing the keys of your property to its new owners.',
     'Dernier étage': 'Top floor', 'Dernier étage.': 'Top floor.', 'Vue dégagée': 'Open view', 'Vue exceptionnelle': 'Exceptional view', 'Traversant': 'Dual aspect',
     'Exposé plein sud': 'South facing', 'Exposé au nord': 'North facing', 'Sans vis-à-vis': 'Not overlooked', 'Vis-à-vis': 'Overlooked', 'Vis-à-vis important': 'Heavily overlooked',

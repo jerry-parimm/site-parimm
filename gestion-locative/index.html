@@ -58,18 +58,18 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .gl-sec>h2{margin-bottom:12px}
 .gl-sec>.gl-chapo{max-width:40em;margin:0 auto 36px;text-align:center;color:var(--texte2)}
 .gl-cartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.gl-carte{border:1px solid var(--trait);border-radius:4px;background:var(--fond);padding:26px 24px;display:flex;flex-direction:column;gap:10px}
+.gl-carte{border:1px solid var(--trait);border-radius:4px;background:var(--fond);padding:26px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
 .gl-ic{width:44px;height:44px;border-radius:50%;background:var(--fond2);color:var(--bleu);display:flex;align-items:center;justify-content:center}
 .gl-ic svg{width:22px;height:22px}
-.gl-carte h3{font-size:24px;text-align:left}
+.gl-carte h3{font-size:24px;text-align:center}
 .gl-carte p{font-size:16px;color:var(--texte2)}
 .gl-etapes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:e}
-.gl-etapes li{counter-increment:e;position:relative;padding:22px 20px 22px;border-top:2px solid var(--bleu);background:var(--fond2);display:flex;flex-direction:column;gap:8px}
+.gl-etapes li{counter-increment:e;position:relative;padding:22px 20px 22px;border-top:2px solid var(--bleu);background:var(--fond2);display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
 .gl-etapes li::before{content:counter(e);font-family:Newsreader,Georgia,serif;font-size:38px;line-height:1;color:var(--bleu)}
 .gl-etapes b{font-size:17px;color:var(--texte)}
 .gl-etapes span{font-size:15.5px;color:var(--texte2)}
 .gl-tarifs{max-width:640px;margin:0 auto;border:1px solid var(--trait);border-radius:4px;overflow:hidden}
-.gl-tarifs div{display:flex;justify-content:space-between;gap:16px;padding:14px 20px;border-top:1px solid var(--trait2);font-size:16px}
+.gl-tarifs div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding:14px 20px;border-top:1px solid var(--trait2);font-size:16px}
 .gl-tarifs div:first-child{border-top:0}
 .gl-tarifs div:nth-child(odd){background:var(--fond2)}
 .gl-tarifs b{color:var(--bleu);white-space:nowrap}
@@ -96,13 +96,13 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 </div>
 <nav class="hnav" id="menu" aria-label="Menu principal">
 <div class="hnav-in">
-<div class="hnav-liens"><div class="hn-groupe"><p class="hn-titre">Trouver un bien</p><a href="/nos-biens/"><span class="hn-t">Nos annonces</span></a><a href="/services/"><span class="hn-t">Nos services</span></a></div><div class="hn-groupe"><p class="hn-titre">Propriétaires</p><a href="/estimation/"><span class="hn-t">Estimer mon bien</span></a><a href="/gestion-locative/" aria-current="page"><span class="hn-t">Mettre mon bien en gestion locative</span></a><a href="/prix-immobilier/"><span class="hn-t">Prix de l'immobilier</span></a></div><div class="hn-groupe"><p class="hn-titre">L'agence</p><a href="/"><span class="hn-t">Accueil</span></a><a href="/agence/"><span class="hn-t">L'agence</span></a><a href="/nos-honoraires/"><span class="hn-t">Honoraires</span></a><a href="/contact/"><span class="hn-t">Contact</span></a></div></div>
+<div class="hnav-liens"><div class="hn-groupe"><p class="hn-titre">Trouver un bien</p><a href="/nos-biens/"><span class="hn-t">Nos annonces</span></a><a href="/services/"><span class="hn-t">Nos services</span></a><a href="/nos-honoraires/"><span class="hn-t">Honoraires</span></a></div><div class="hn-groupe"><p class="hn-titre">Propriétaires</p><a href="/estimation/"><span class="hn-t">Estimer mon bien</span></a><a href="/gestion-locative/" aria-current="page"><span class="hn-t">Mettre mon bien en gestion locative</span></a><a href="/prix-immobilier/"><span class="hn-t">Prix de l'immobilier</span></a></div><div class="hn-groupe"><p class="hn-titre">L'agence</p><a href="/"><span class="hn-t">Accueil</span></a><a href="/agence/"><span class="hn-t">L'agence</span></a><a href="/contact/"><span class="hn-t">Contact</span></a></div></div>
 </div>
 </nav>
 </header>
 
 <section class="rise wrap gl-hero">
-<p class="gl-surtitre">Gestion locative · Paris, Île-de-France et toute la France</p>
+<p class="gl-surtitre">Paris, Île-de-France et toute la France</p>
 <h1>Confiez-nous la gestion de votre bien</h1>
 <p>Nous louons votre bien, encaissons les loyers et suivons votre locataire au quotidien. Vous percevez vos revenus sereinement : nous nous occupons de tout.</p>
 <div class="gl-boutons"><a class="btn" href="/contact/?projet=gestion">Mettre mon bien en gestion</a><a class="btn-l" href="#tarifs">Voir nos honoraires</a></div>
