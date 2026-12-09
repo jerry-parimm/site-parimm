@@ -50,7 +50,7 @@
     'Visite virtuelle': 'Virtual tour', 'Vidéo': 'Video', 'Visite 3D': '3D tour', 'Précédent': 'Previous', 'Suivant': 'Next',
     'Lancer la visite virtuelle': 'Play the virtual tour', 'Lancer la vidéo': 'Play the video', 'Lancer la visite 3D': 'Start the 3D tour',
     'La visite virtuelle est également disponible': 'The virtual tour is also available', 'La vidéo est également disponible': 'The video is also available',
-    'La visite 3D est également disponible': 'The 3D tour is also available', 'ici': 'here', 'Bien placé': 'Well located', 'Bien agencé': 'Well laid out', 'À découvrir': 'Worth a visit', 'Atout': 'Highlight',
+    'La visite 3D est également disponible': 'The 3D tour is also available', 'ici': 'here', 'Lumineux': 'Bright', 'Bien agencé': 'Well laid out', 'À découvrir': 'Worth a visit', 'Atout': 'Highlight',
     'Lecture sur YouTube': 'Plays on YouTube', 'Lecture sur Vimeo': 'Plays on Vimeo', 'Lecture sur Matterport': 'Opens in Matterport', 'Visite virtuelle 3D': '3D virtual tour', 'Lire toute la description': 'Read the full description', 'Réduire': 'Show less',
     'Performance énergétique': 'Energy performance', 'Copier le lien de ce bien': 'Copy the link to this property', 'Lien copié': 'Link copied',
     'Ce bien vous intéresse ?': 'Interested in this property?', 'Demander une visite': 'Book a viewing',
