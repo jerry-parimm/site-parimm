@@ -141,6 +141,7 @@
     '. Il se remplit tout seul à son arrivée, sinon saisissez-le ci-dessous.': '. It fills in by itself when it arrives; otherwise, enter it below.',
     'Code reçu par SMS': 'Code received by text message',
     'Pas reçu ?': 'Not received?', 'recevoir le code par email': 'get the code by email', 'corriger mon numéro': 'correct my number',
+    'Le SMS tarde ?': 'SMS taking a while?', 'Recevez plutôt le code par email': 'Get the code by email instead',
     'Le code reçu par SMS a 6 chiffres.': 'The code received by text message has 6 digits.',
     'Un code vient d’être envoyé par SMS : il arrive en général en moins d’une minute.': 'A code has just been texted to you: it usually arrives in less than a minute.',
     'Nouveau code envoyé par SMS. Utilisez le dernier reçu.': 'New code texted. Use the latest one you received.',
