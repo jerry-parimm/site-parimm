@@ -112,7 +112,7 @@
     /* ---------- estimation en ligne */
     'Les détails': 'The details', 'Vos coordonnées': 'Your details',
     'Quelques informations pour trouver les ventes comparables autour de chez vous.': 'A few details to find comparable sales near you.',
-    "Une fois l'estimation terminée, vous pourrez la télécharger en PDF.": 'Once your valuation is ready, you can download it as a PDF.',
+    'À la fin, vous pourrez télécharger si vous le souhaitez un PDF qui résume votre estimation.': 'At the end, you can download a PDF summarising your valuation if you wish.',
     'Duplex': 'Duplex', 'Loft': 'Loft', '(numéro et rue : l’estimation est plus précise)': '(number and street: the valuation is more accurate)',
     'Ville': 'Town', 'Surface habitable (m²)': 'Living area (m²)', 'Nombre de pièces': 'Number of rooms', '7 pièces et plus': '7 rooms or more',
     'Chaque détail affine le prix. Rien n’est obligatoire ici.': 'Each detail refines the price. Nothing is required here.',
