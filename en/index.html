@@ -45,14 +45,14 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .btn{display:inline-block;padding:14px 26px;border-radius:2px;text-decoration:none;font-weight:600;background:var(--bleu-fond);color:#ffffff}
 .btn:hover{background:var(--bleu-fond-h);color:#ffffff}
 .inv a{color:#ffffff}.inv a:hover{color:#cfd9ee}.inv .btn{background:var(--fond);color:var(--bleu)}.inv .btn:hover{background:var(--trait);color:var(--bleu)}
-.hl-p,.hl-h{animation-delay:.8s}.sp{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:sp-end .01s linear .76s forwards}
+.hl-p,.hl-h{animation-delay:2s}.sp{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:sp-end .025s linear 1.9s forwards}
 .sp-d{position:absolute;top:0;bottom:0;width:50.2%;background:var(--fond)}
-.sp-l{left:0;animation:sp-ol .3s cubic-bezier(.76,0,.2,1) .45s forwards}
-.sp-r{right:0;animation:sp-or .3s cubic-bezier(.76,0,.2,1) .45s forwards}
-.sp-logo{position:relative;z-index:2;width:min(560px,80vw);aspect-ratio:1065 / 724;animation:sp-ctr .2s cubic-bezier(.6,0,.2,1) .34s forwards,sp-fade .15s ease .5s forwards}
+.sp-l{left:0;animation:sp-ol .75s cubic-bezier(.76,0,.2,1) 1.125s forwards}
+.sp-r{right:0;animation:sp-or .75s cubic-bezier(.76,0,.2,1) 1.125s forwards}
+.sp-logo{position:relative;z-index:2;width:min(560px,80vw);aspect-ratio:1065 / 724;animation:sp-ctr .5s cubic-bezier(.6,0,.2,1) .85s forwards,sp-fade .375s ease 1.25s forwards}
 .sp-logo img{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
-.sp-a{clip-path:inset(0 0 34.9% 0);transform-origin:50% 31.8%;animation:sp-up .22s cubic-bezier(.2,.8,.2,1) 0s both,sp-grow .35s ease .42s forwards}
-.sp-b{clip-path:inset(65.1% 0 0 0);animation:sp-win .18s cubic-bezier(.7,0,.2,1) .06s both,sp-wout .18s cubic-bezier(.7,0,.3,1) .32s forwards}
+.sp-a{clip-path:inset(0 0 34.9% 0);transform-origin:50% 31.8%;animation:sp-up .55s cubic-bezier(.2,.8,.2,1) 0s both,sp-grow .875s ease 1.05s forwards}
+.sp-b{clip-path:inset(65.1% 0 0 0);animation:sp-win .45s cubic-bezier(.7,0,.2,1) .15s both,sp-wout .45s cubic-bezier(.7,0,.3,1) .8s forwards}
 @keyframes sp-up{from{clip-path:inset(65.1% 0 34.9% 0);transform:translateY(18px)}to{clip-path:inset(0 0 34.9% 0);transform:none}}
 @keyframes sp-win{from{clip-path:inset(65.1% 100% 0 0)}to{clip-path:inset(65.1% 0 0 0)}}
 @keyframes sp-wout{from{clip-path:inset(65.1% 0 0 0)}to{clip-path:inset(65.1% 0 0 100%)}}
