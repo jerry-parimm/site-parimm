@@ -45,23 +45,29 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .btn{display:inline-block;padding:14px 26px;border-radius:2px;text-decoration:none;font-weight:600;background:var(--bleu-fond);color:#ffffff}
 .btn:hover{background:var(--bleu-fond-h);color:#ffffff}
 .inv a{color:#ffffff}.inv a:hover{color:#cfd9ee}.inv .btn{background:var(--fond);color:var(--bleu)}.inv .btn:hover{background:var(--trait);color:var(--bleu)}
-.hl-p,.hl-h{animation-delay:2s}.sp{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:sp-end .025s linear 1.9s forwards}
+.hl-p,.hl-h{animation-delay:1.6s}.sp{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:sp-end .01s linear 1.75s forwards}
 .sp-d{position:absolute;top:0;bottom:0;width:50.2%;background:var(--fond)}
-.sp-l{left:0;animation:sp-ol .75s cubic-bezier(.76,0,.2,1) 1.125s forwards}
-.sp-r{right:0;animation:sp-or .75s cubic-bezier(.76,0,.2,1) 1.125s forwards}
-.sp-logo{position:relative;z-index:2;width:min(560px,80vw);aspect-ratio:1065 / 724;animation:sp-ctr .5s cubic-bezier(.6,0,.2,1) .85s forwards,sp-fade .375s ease 1.25s forwards}
-.sp-logo img{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
-.sp-a{clip-path:inset(0 0 34.9% 0);transform-origin:50% 31.8%;animation:sp-up .55s cubic-bezier(.2,.8,.2,1) 0s both,sp-grow .875s ease 1.05s forwards}
-.sp-b{clip-path:inset(65.1% 0 0 0);animation:sp-win .45s cubic-bezier(.7,0,.2,1) .15s both,sp-wout .45s cubic-bezier(.7,0,.3,1) .8s forwards}
-@keyframes sp-up{from{clip-path:inset(65.1% 0 34.9% 0);transform:translateY(18px)}to{clip-path:inset(0 0 34.9% 0);transform:none}}
-@keyframes sp-win{from{clip-path:inset(65.1% 100% 0 0)}to{clip-path:inset(65.1% 0 0 0)}}
-@keyframes sp-wout{from{clip-path:inset(65.1% 0 0 0)}to{clip-path:inset(65.1% 0 0 100%)}}
-@keyframes sp-ctr{to{transform:translateY(18.2%)}}
-@keyframes sp-grow{to{transform:scale(1.12)}}
-@keyframes sp-fade{to{opacity:0}}
+.sp-l{left:0;animation:sp-ol .45s cubic-bezier(.76,0,.2,1) 1.25s forwards}
+.sp-r{right:0;animation:sp-or .45s cubic-bezier(.76,0,.2,1) 1.25s forwards}
+.sp-logo{position:relative;z-index:2;width:min(560px,80vw);aspect-ratio:1065 / 724;transform-origin:58.6% 55.8%;animation:sp-in .3s ease-out both,sp-zoom .55s cubic-bezier(.55,0,.45,1) 1.1s forwards}
+.sp-logo img,.sp-logo svg{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
+.sp-logo svg{overflow:visible;--k-bleu:#3456a0}
+.sp-porte{transform-box:fill-box;transform-origin:left center;animation:sp-ouvre .3s cubic-bezier(.5,0,.3,1) .85s forwards}
+.sp-cle,.sp-cle-t{transform-box:view-box;transform-origin:0 0}
+.sp-cle{animation:sp-cle-in .4s cubic-bezier(.2,.8,.2,1) .15s both,sp-cle-out .15s ease .95s forwards}
+.sp-cle-t{animation:sp-tourne .25s ease-in-out .6s both}
+.sp-halo{opacity:0;animation:sp-halo .35s ease .9s forwards}
+@keyframes sp-in{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes sp-cle-in{from{opacity:0;transform:translateX(240px)}to{opacity:1;transform:none}}
+@keyframes sp-tourne{0%{transform:none}45%{transform:scaleY(.12)}100%{transform:scaleY(-1)}}
+@keyframes sp-cle-out{to{opacity:0}}
+@keyframes sp-ouvre{to{transform:scaleX(.1) skewY(-12deg)}}
+@keyframes sp-halo{to{opacity:.95}}
+@keyframes sp-zoom{0%{transform:scale(1);opacity:1}55%{opacity:1}100%{transform:scale(9);opacity:0}}
 @keyframes sp-ol{to{transform:translateX(-101%)}}
 @keyframes sp-or{to{transform:translateX(101%)}}
 @keyframes sp-end{to{visibility:hidden}}
+@media (prefers-color-scheme:dark){.sp-logo svg{--k-bleu:#ededed}}
 @media (prefers-reduced-motion:reduce){.sp{display:none}}
 .btn-o{display:inline-block;padding:13px 26px;border:1px solid #ffffff;border-radius:2px;text-decoration:none;font-weight:600;color:#ffffff}
 .btn-o:hover{background:rgba(255,255,255,.16)}
@@ -87,7 +93,7 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 
 <div>
 
-<div class="sp" aria-hidden="true"><div class="sp-d sp-l"></div><div class="sp-d sp-r"></div><div class="sp-logo"><img class="sp-a logo-clair" src="/images/logo-parimm-t.png" alt=""><img class="sp-b logo-clair" src="/images/logo-parimm-t.png" alt=""></div></div>
+<div class="sp" aria-hidden="true"><div class="sp-d sp-l"></div><div class="sp-d sp-r"></div><div class="sp-logo"><img class="logo-clair" src="/images/logo-parimm-t.png" alt=""><svg viewBox="0 0 1065 724" aria-hidden="true" focusable="false"><defs><radialGradient id="sp-g"><stop offset="0" stop-color="#ffe3a0"/><stop offset="1" stop-color="#ffe3a0" stop-opacity="0"/></radialGradient></defs><circle class="sp-halo" cx="624" cy="404" r="130" fill="url(#sp-g)"/><rect x="594" y="356" width="60" height="92" rx="3" fill="var(--k-bleu)"/><rect x="601" y="363" width="46" height="85" fill="#f6c453"/><g class="sp-porte"><rect x="601" y="363" width="46" height="85" fill="var(--k-bleu)"/><rect x="607" y="370" width="34" height="30" fill="none" stroke="var(--fond)" stroke-opacity=".35" stroke-width="2"/><circle cx="636" cy="406" r="4.5" fill="var(--fond)"/><path d="M634 408h4l1.6 9h-7.2z" fill="var(--fond)"/></g><g transform="translate(638 405) scale(1.5)"><g class="sp-cle"><g class="sp-cle-t"><rect x="-2" y="-3.5" width="66" height="7" rx="2" fill="#d9a83e"/><rect x="6" y="3" width="6" height="10" fill="#d9a83e"/><rect x="17" y="3" width="6" height="7" fill="#d9a83e"/><circle cx="80" cy="0" r="14" fill="none" stroke="#d9a83e" stroke-width="8"/></g></g></g></svg></div></div>
 <header class="hdr">
 <div class="hdr-in">
 <a class="hlogo" href="/en/" aria-label="PARIMM, home"><span class="hl-m"><img class="hl-p" src="/images/logo-p-200.png" alt="" width="194" height="200"><img class="hl-h" src="/images/logo-maison-200.png" alt="" width="194" height="200"></span><span class="hmarque"><span class="hm-nom">PARIMM</span><span class="hm-sous">Real Estate &amp; Advice</span></span></a>
@@ -150,11 +156,11 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 <p class="loc15-liens"><a href="/prix-immobilier/paris-15e/">Price per m² in the 15th (in French)</a><a href="/en/properties/">Our flats for sale and to let</a><a href="/en/property-management/">Property management</a></p>
 <div class="faq15">
 <h2>Frequently asked questions</h2>
-<details><summary>Where is the PARIMM agency?</summary><p>At 39 rue du Docteur Roux, 75015 Paris, near Pasteur metro station. The agency is open Monday to Friday, 10 am to 6:30 pm. Phone: +33 1 45 67 05 19.</p></details><details><summary>Which neighbourhoods do you cover?</summary><p>The whole 15th arrondissement (Pasteur, Vaugirard, Convention, Commerce, Grenelle, Javel, Saint-Lambert, Necker…), every arrondissement of Paris and the whole Île-de-France region for lettings. For sales and property management, we work anywhere in France.</p></details><details><summary>How much does a valuation cost?</summary><p>It is free. You can do it online in a few minutes, based on actual sales in your neighbourhood: <a href="/en/valuation/">value my property</a>. An adviser then calls you within 48 hours to refine it.</p></details><details><summary>What are your fees?</summary><p>Our sales, letting and property management fees are published on our <a href="/en/fees/">Fees</a> page, with no hidden costs.</p></details><details><summary>Can you manage my flat for me?</summary><p>Yes. We find the tenant, draw up the lease, collect the rent, send the rent receipts and look after the tenant day to day. Everything is explained on our <a href="/en/property-management/">Property management</a> page.</p></details>
+<details><summary>Where is the PARIMM agency?</summary><p>At 39 rue du Docteur Roux, 75015 Paris, near Pasteur metro station. The agency is open Monday to Friday, 10 am to 6:30 pm. Phone: +33 1 45 67 05 19.</p></details><details><summary>Which neighbourhoods do you cover?</summary><p>We work throughout Paris and the whole Île-de-France region, for sales, lettings and property management, starting with the 15th arrondissement, our home ground (Pasteur, Vaugirard, Convention, Commerce, Grenelle, Javel, Saint-Lambert, Necker…). Is your property somewhere else? We can also help you anywhere in France.</p></details><details><summary>How much does a valuation cost?</summary><p>It is free. You can do it online in a few minutes, based on actual sales in your neighbourhood: <a href="/en/valuation/">value my property</a>. An adviser then calls you within 48 hours to refine it.</p></details><details><summary>What are your fees?</summary><p>Our sales, letting and property management fees are published on our <a href="/en/fees/">Fees</a> page, with no hidden costs.</p></details><details><summary>Can you manage my flat for me?</summary><p>Yes. We find the tenant, draw up the lease, collect the rent, send the rent receipts and look after the tenant day to day. Everything is explained on our <a href="/en/property-management/">Property management</a> page.</p></details>
 </div>
 </div>
 </section>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where is the PARIMM agency?", "acceptedAnswer": {"@type": "Answer", "text": "At 39 rue du Docteur Roux, 75015 Paris, near Pasteur metro station. The agency is open Monday to Friday, 10 am to 6:30 pm. Phone: +33 1 45 67 05 19."}}, {"@type": "Question", "name": "Which neighbourhoods do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "The whole 15th arrondissement (Pasteur, Vaugirard, Convention, Commerce, Grenelle, Javel, Saint-Lambert, Necker…), every arrondissement of Paris and the whole Île-de-France region for lettings. For sales and property management, we work anywhere in France."}}, {"@type": "Question", "name": "How much does a valuation cost?", "acceptedAnswer": {"@type": "Answer", "text": "It is free. You can do it online in a few minutes, based on actual sales in your neighbourhood: value my property. An adviser then calls you within 48 hours to refine it."}}, {"@type": "Question", "name": "What are your fees?", "acceptedAnswer": {"@type": "Answer", "text": "Our sales, letting and property management fees are published on our Fees page, with no hidden costs."}}, {"@type": "Question", "name": "Can you manage my flat for me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We find the tenant, draw up the lease, collect the rent, send the rent receipts and look after the tenant day to day. Everything is explained on our Property management page."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where is the PARIMM agency?", "acceptedAnswer": {"@type": "Answer", "text": "At 39 rue du Docteur Roux, 75015 Paris, near Pasteur metro station. The agency is open Monday to Friday, 10 am to 6:30 pm. Phone: +33 1 45 67 05 19."}}, {"@type": "Question", "name": "Which neighbourhoods do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "We work throughout Paris and the whole Île-de-France region, for sales, lettings and property management, starting with the 15th arrondissement, our home ground (Pasteur, Vaugirard, Convention, Commerce, Grenelle, Javel, Saint-Lambert, Necker…). Is your property somewhere else? We can also help you anywhere in France."}}, {"@type": "Question", "name": "How much does a valuation cost?", "acceptedAnswer": {"@type": "Answer", "text": "It is free. You can do it online in a few minutes, based on actual sales in your neighbourhood: value my property. An adviser then calls you within 48 hours to refine it."}}, {"@type": "Question", "name": "What are your fees?", "acceptedAnswer": {"@type": "Answer", "text": "Our sales, letting and property management fees are published on our Fees page, with no hidden costs."}}, {"@type": "Question", "name": "Can you manage my flat for me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We find the tenant, draw up the lease, collect the rent, send the rent receipts and look after the tenant day to day. Everything is explained on our Property management page."}}]}</script>
 
 <section id="parimm-avis" aria-label="Google reviews from our clients" hidden style="background: var(--fond3)"></section>
 <script src="https://crm.parimm.com/api/public/site/avis.js" defer></script>
