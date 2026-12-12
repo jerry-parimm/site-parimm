@@ -43,11 +43,23 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 .btn{display:inline-block;padding:14px 26px;border-radius:2px;text-decoration:none;font-weight:600;background:var(--bleu-fond);color:#ffffff}
 .btn:hover{background:var(--bleu-fond-h);color:#ffffff}
 .inv a{color:#ffffff}.inv a:hover{color:#cfd9ee}.inv .btn{background:var(--fond);color:var(--bleu)}.inv .btn:hover{background:var(--trait);color:var(--bleu)}
-.hl-p,.hl-h{animation-delay:.7s}.no-intro .hl-p,.no-intro .hl-h{animation-delay:0s}.sp{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;background:var(--fond);pointer-events:none;animation:sp-out .3s ease-in .6s forwards}.sp-logo{position:relative;width:min(420px,70vw);aspect-ratio:1065 / 724;animation:sp-in .35s cubic-bezier(.2,.8,.2,1) both,sp-grow .3s ease-in .6s forwards}.sp-logo img,.sp-logo svg{position:absolute;top:0;left:0;width:100%;height:100%;display:block}.sp-lum{filter:drop-shadow(0 0 5px rgba(242,193,78,.85))}.sp-lum rect{fill:#f2c14e;opacity:0;animation:sp-lum .14s ease-out .3s forwards}.sp-lum rect:nth-child(2){animation-delay:.36s}.sp-lum rect:nth-child(3){animation-delay:.42s}.sp-lum rect:nth-child(4){animation-delay:.48s}
-@keyframes sp-in{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
-@keyframes sp-lum{to{opacity:1}}
-@keyframes sp-grow{to{transform:scale(1.08)}}
-@keyframes sp-out{to{opacity:0}}
+.sp{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:sp-end .01s linear 1.25s forwards}
+.sp-d{position:absolute;top:0;bottom:0;width:50.2%;background:var(--fond)}
+.sp-l{left:0;animation:sp-ol .42s cubic-bezier(.76,0,.2,1) .8s forwards}
+.sp-r{right:0;animation:sp-or .42s cubic-bezier(.76,0,.2,1) .8s forwards}
+.sp-logo{position:relative;z-index:2;width:min(560px,80vw);aspect-ratio:1065 / 724;animation:sp-ctr .35s cubic-bezier(.6,0,.2,1) .62s forwards,sp-fade .25s ease .9s forwards}
+.sp-logo img{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
+.sp-a{clip-path:inset(0 0 34.9% 0);transform-origin:50% 31.8%;animation:sp-up .38s cubic-bezier(.2,.8,.2,1) 0s both,sp-grow .6s ease .75s forwards}
+.sp-b{clip-path:inset(65.1% 0 0 0);animation:sp-win .3s cubic-bezier(.7,0,.2,1) .12s both,sp-wout .3s cubic-bezier(.7,0,.3,1) .58s forwards}
+@keyframes sp-up{from{clip-path:inset(65.1% 0 34.9% 0);transform:translateY(18px)}to{clip-path:inset(0 0 34.9% 0);transform:none}}
+@keyframes sp-win{from{clip-path:inset(65.1% 100% 0 0)}to{clip-path:inset(65.1% 0 0 0)}}
+@keyframes sp-wout{from{clip-path:inset(65.1% 0 0 0)}to{clip-path:inset(65.1% 0 0 100%)}}
+@keyframes sp-ctr{to{transform:translateY(18.2%)}}
+@keyframes sp-grow{to{transform:scale(1.12)}}
+@keyframes sp-fade{to{opacity:0}}
+@keyframes sp-ol{to{transform:translateX(-101%)}}
+@keyframes sp-or{to{transform:translateX(101%)}}
+@keyframes sp-end{to{visibility:hidden}}
 @media (prefers-reduced-motion:reduce){.sp{display:none}}
 .btn-o{display:inline-block;padding:13px 26px;border:1px solid #ffffff;border-radius:2px;text-decoration:none;font-weight:600;color:#ffffff}
 .btn-o:hover{background:rgba(255,255,255,.16)}
@@ -71,10 +83,9 @@ p{margin:0}a{color:var(--bleu)}a:hover{color:var(--bleu-h)}
 <body>
 
 
-<div class="sp" aria-hidden="true"><div class="sp-logo"><img class="logo-clair" src="/images/logo-parimm-t.png" alt=""><svg viewBox="0 0 1065 724" aria-hidden="true" focusable="false"><g class="sp-lum"><rect x="500" y="322" width="30" height="30"/><rect x="538" y="322" width="30" height="30"/><rect x="538" y="361" width="30" height="30"/><rect x="500" y="361" width="30" height="30"/></g></svg></div></div>
-<script>setTimeout(function(){var e=document.querySelector('.sp');if(e)e.remove();},950);</script>
-<div class="pg">
+<div>
 
+<div class="sp" aria-hidden="true"><div class="sp-d sp-l"></div><div class="sp-d sp-r"></div><div class="sp-logo"><img class="sp-a logo-clair" src="/images/logo-parimm-t.png" alt=""><img class="sp-b logo-clair" src="/images/logo-parimm-t.png" alt=""></div></div>
 <header class="hdr">
 <div class="hdr-in">
 <a class="hlogo" href="/" aria-label="PARIMM, accueil"><span class="hl-m"><img class="hl-p" src="/images/logo-p-200.png" alt="" width="194" height="200"><img class="hl-h" src="/images/logo-maison-200.png" alt="" width="194" height="200"></span><span class="hmarque"><span class="hm-nom">PARIMM</span><span class="hm-sous">Immobilier &amp; Conseils</span></span></a>
