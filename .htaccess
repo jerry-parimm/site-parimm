@@ -25,6 +25,11 @@ RewriteRule ^ https://parimm.com%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.parimm\.com$ [NC]
 RewriteRule ^ https://parimm.com%{REQUEST_URI} [L,R=301]
 
+# 2 bis) Les anciennes pages légales sont regroupées dans /infos-legales/ (un onglet chacune)
+RewriteRule ^mentions-legales/?(index\.html)?$ https://parimm.com/infos-legales/#mentions-legales [R=301,NE,L]
+RewriteRule ^politique-de-confidentialite/?(index\.html)?$ https://parimm.com/infos-legales/#confidentialite [R=301,NE,L]
+RewriteRule ^cgu/?(index\.html)?$ https://parimm.com/infos-legales/#cgu [R=301,NE,L]
+
 # 3) /dossier/index.html est redirigé vers /dossier/ (évite les doublons pour Google)
 RewriteCond %{THE_REQUEST} \s/+(.*?/)?index\.html[\s?] [NC]
 RewriteRule ^(.*?/)?index\.html$ https://parimm.com/$1 [R=301,L]

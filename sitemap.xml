@@ -33,15 +33,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://parimm.com/mentions-legales/</loc>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/politique-de-confidentialite/</loc>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://parimm.com/cgu/</loc>
+    <loc>https://parimm.com/infos-legales/</loc>
     <priority>0.2</priority>
   </url>
   <url>
