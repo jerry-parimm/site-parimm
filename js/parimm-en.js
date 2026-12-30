@@ -11,6 +11,8 @@
     'Ouvrir le menu': 'Open the menu', 'Fermer le menu': 'Close the menu',
     /* ---------- annonces : liste, tri, filtres */
     'Tout': 'All', 'Vente ou location': 'Sale or rent', 'Trier': 'Sort', 'Trier les biens': 'Sort properties',
+    'Les biens qui correspondent à votre recherche': 'Properties matching your search', 'Voir tous nos biens': 'View all our properties',
+    'Ces biens ne sont plus en ligne. Voici tous nos biens disponibles en ce moment.': 'These properties are no longer listed. Here are all our properties currently available.',
     'Notre sélection': 'Our selection', 'Les plus récents': 'Newest first', 'Prix croissant': 'Price: low to high', 'Prix décroissant': 'Price: high to low',
     'Les plus grands': 'Largest first', 'Filtres': 'Filters', 'Type de bien': 'Property type', 'Tous': 'All',
     'Appartement': 'Apartment', 'Maison': 'House', 'Pièces': 'Rooms', 'Toutes': 'Any', 'Budget maximum (€)': 'Maximum budget (€)',
